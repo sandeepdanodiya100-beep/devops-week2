@@ -1,5 +1,4 @@
 # My DevOps Week 2 Project
-
 Hello! I am learning DevOps Engineering.
 
 ## Skills I am learning
