@@ -1,0 +1,8 @@
+My DevOps Learning Notes
+
+1. Linux
+2. Git
+3. GitHub
+4. Python
+5. Docker
+6. AWS
