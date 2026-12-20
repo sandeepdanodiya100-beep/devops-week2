@@ -1,0 +1,7 @@
+Docker Learning Notes
+
+1. Docker is a containerisation platform.
+2. Images are templates for containers.
+3. Containers run applications.
+4. Dockerfile defines how to build an image.
+5. Docker Compose manages multi-container applications.
